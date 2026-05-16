@@ -7,6 +7,8 @@ DEBUG = False
 
 ALLOWED_HOSTS = ["*"]
 
+oh
+
 INSTALLED_APPS = [
     'django.contrib.contenttypes',
     'django.contrib.staticfiles',
